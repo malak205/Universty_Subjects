@@ -1,0 +1,377 @@
+:root {
+    --main-color: #1c8ebf;
+    --main-color-light: #6fc8f7;
+    --text-primary: #111111be;
+    --text-secondary: #777;
+    --text-card: #f7f7f7;
+    --bg-primary: #eee;
+    --header-bg: #fff;
+    --card-bg: linear-gradient(135deg, var(--main-color), var(--main-color-light));
+    --card-icon-btn-bg: #1c8ebfcc;
+}
+
+body.dark-mode {
+    /* Dark Mode Colors */
+    --bg-primary: #111;
+    --header-bg: #333;
+    --text-primary: #eee;
+    --text-secondary: #ccc;
+    --card-bg: linear-gradient(135deg, #222, #444);
+    --card-icon-btn-bg: #444;
+}
+
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    /* border: 1px solid red; */
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    width: 100%;
+}
+
+
+/* Small */
+
+@media (min-width: 768px) {
+    .container {
+        width: 750px;
+    }
+}
+
+
+/* Medium */
+
+@media (min-width: 992px) {
+    .container {
+        width: 970px;
+    }
+}
+
+
+/* Large */
+
+@media (min-width: 1200px) {
+    .container {
+        width: 1170px;
+    }
+}
+
+
+/* Switch Mode */
+
+.mode-toggle {
+    font-size: 2.3em;
+    width: 50px;
+    height: 50px;
+    border: none;
+    cursor: pointer;
+    border-radius: 50%;
+    margin-inline-end: 10px;
+    transition: 0.3s;
+}
+
+.mode-toggle:hover,
+.lang-toggle:hover {
+    transform: scale(1.2);
+}
+
+body.dark-mode .mode-toggle,
+body.dark-mode .lang-toggle {
+    background-color: #444;
+}
+
+body.dark-mode .circle {
+    transform: translateX(30px);
+}
+
+
+/* Switch Languge */
+
+.lang-toggle {
+    font-size: 1.4em;
+    width: 50px;
+    height: 50px;
+    border: none;
+    cursor: pointer;
+    border-radius: 50%;
+    color: var(--text-primary);
+    transition: 0.3s;
+}
+
+span.en {
+    display: none;
+}
+
+body.en-lang .span.ar {
+    display: none;
+}
+
+body.en-lang .span.en {
+    display: inline;
+}
+
+
+/* Header */
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+    box-shadow: 0 0 10px #ddd;
+    height: 75px;
+    background-color: var(--header-bg);
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+}
+
+header .logo img {
+    height: 65px;
+    width: 65px;
+    border-radius: 50%;
+}
+
+header .logo i {
+    color: var(--main-color);
+    margin-inline-end: 10px;
+}
+
+header .logo h1 {
+    color: var(--main-color);
+}
+
+header .search form {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+header .search input {
+    width: 300px;
+    padding: 10px 40px;
+    background-color: #f2f2f2;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+}
+
+header .search i {
+    position: absolute;
+    padding-inline-start: 15px;
+    color: var(--text-primary);
+}
+
+header .user {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .account {
+    display: flex;
+    align-items: center;
+    margin-inline-end: 30px;
+}
+
+header .account i {
+    margin-inline-start: 5px;
+    color: #495980;
+}
+
+header .account span {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: var(--text-primary);
+}
+
+@media (max-width: 767px) {
+    header {
+        padding: 0 20px;
+    }
+
+    header .logo img {
+        height: 45px;
+        width: 45px;
+    }
+
+    header .logo i {
+        font-size: 1em;
+        margin-inline-end: 5px;
+    }
+
+    header .logo h1 {
+        font-size: 1em;
+    }
+
+    header .search input {
+        width: 190px;
+        font-size: 1em;
+    }
+
+    header .search i {
+        font-size: 0.8em;
+    }
+
+    .lang-toggle,
+    .mode-toggle {
+        width: 30px;
+        height: 30px;
+        font-size: 0.9em;
+    }
+
+    .mode-toggle {
+        font-size: 1.3em;
+        margin-inline-start: 10px
+    }
+}
+
+.content {
+    background-color: var(--bg-primary);
+    padding: 40px 0;
+}
+
+.content .container>p {
+    color: var(--text-secondary);
+    margin-bottom: 50px;
+    font-size: 1.2em;
+}
+
+.content .subjects {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.content .subjects .card {
+    background: var(--card-bg);
+    padding: 30px 20px;
+    border-start-start-radius: 20px;
+    border-start-end-radius: 120px;
+    border-end-start-radius: 120px;
+    border-end-end-radius: 20px;
+    box-shadow: 5px 10px 10px #00000016;
+    border: 1px solid #ddd;
+    position: relative;
+    transition: 0.3s;
+}
+
+.content .subjects .card:hover {
+    transform: translateY(-15px) scale(1.05);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+.content .card .icon {
+    background-color: var(--card-icon-btn-bg);
+    width: fit-content;
+    padding: 10px;
+    border-radius: 30px;
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    transition: 0.3s;
+}
+
+[dir="ltr"] .content .card .icon {
+    left: -20px;
+}
+
+.content .card .icon i {
+    color: #fff;
+    font-size: 2em;
+}
+
+.content .card .info {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.content .card .info h4 {
+    color: #fff;
+    margin-bottom: 10px;
+    font-size: 1.5em;
+}
+
+.content .card .info p {
+    font-size: 1.1em;
+    color: var(--text-card);
+}
+
+.content .card .progress {
+    width: 100%;
+    background-color: var(--bg-primary);
+    height: 5px;
+    margin-bottom: 20px;
+}
+
+.content .card .progress span {
+    display: block;
+    background-color: var(--main-color);
+    width: 70%;
+    height: 5px;
+}
+
+.content .card .more {
+    background-color: var(--card-icon-btn-bg);
+    text-align: center;
+    padding: 10px;
+    border-radius: 20px;
+    width: fit-content;
+    margin: auto;
+    transition: 0.3s;
+}
+
+.content .card .more:hover {
+    transform: scale(1.1);
+}
+
+.content .card .more a {
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.2em;
+    transition: color 0.3s;
+}
+
+
+/* .card-large {
+    grid-column: span 2;
+} */
+
+.card-small {
+    grid-row: span 1;
+}
+
+.card-large {
+    grid-row: span 2;
+}
+
+@media (max-width: 767px) {
+    .content {
+        padding: 10px;
+    }
+}

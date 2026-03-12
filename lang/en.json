@@ -1,0 +1,22 @@
+{
+
+    "logo-h1": "Future Academy",
+    "search": "Search for a subject...",
+    "account-span": "Student",
+    "choose-subject": "Choose a subject to access files and scheduled lectures.",
+    "more-a": "Enter Subject",
+    "negatiation-h4": "Negotiation Skills",
+    "negatiation-p": "Learn effective negotiation strategies and conflict resolution techniques.",
+    "ai-h4": "Artificial Intelligence Programming",
+    "ai-p": "Fundamentals of machine learning, neural networks, and algorithms.",
+    "system-analysis-h4": "System Analysis and Design",
+    "system-analysis-p": "Study the system life cycle, data flow diagrams, and software engineering.",
+    "english-h4": "English",
+    "english-p": "Develop reading, writing, and listening skills in English.",
+    "tech-h4": "Principles of Technology",
+    "tech-p": "Introduction to modern technological concepts and applications.",
+    "digital-cicuit-h4": "Digital Circuit Design",
+    "digital-cicuit-p": "Logic gates, Boolean algebra, and digital system design.",
+    "os-h4": "Operating Systems",
+    "os-p": "Memory management, processes, and file systems in computers."
+}
